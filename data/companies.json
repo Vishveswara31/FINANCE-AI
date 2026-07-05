@@ -1,0 +1,7 @@
+{
+  "TCS": {"risk": "Low", "return": "Moderate", "recommendation": "Buy"},
+  "RELIANCE": {"risk": "Medium", "return": "High", "recommendation": "Hold"},
+  "INFOSYS": {"risk": "Low", "return": "Moderate", "recommendation": "Hold"},
+  "TATA MOTORS": {"risk": "High", "return": "High", "recommendation": "Buy"},
+  "HDFC BANK": {"risk": "Low", "return": "Low", "recommendation": "Sell"}
+}
